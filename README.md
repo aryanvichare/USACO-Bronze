@@ -1,4 +1,33 @@
-# USACO-Bronze
-These are some solutions to the USACO Bronze Competition.
+# USACO Bronze Solutions
 
-This repo will contain the code solutions for the USACO Bronze Competition.  
+This repository contains Java solutions to problems from the USACO Bronze competition.
+
+## About USACO
+
+The USA Computing Olympiad (USACO) is a competition for high school students that tests programming and problem-solving skills. Bronze is the entry-level division.
+
+## Solutions
+
+This repo contains solutions for various USACO Bronze problems, implemented in Java:
+
+| Problem | File |
+|---------|------|
+| Backforth | `backforth.java` |
+| Blist | `blist.java` |
+| Blocks | `blocks.java` |
+| Lifeguards | `lifeguards.java` |
+| Mixmilk | `mixmilk.java` |
+| Ride | `ride.java` |
+| Transform | `transform.java` |
+
+## Running the Solutions
+
+Compile and run any solution with:
+```bash
+javac <filename>.java
+java <filename>
+```
+
+## License
+
+This project is open source. See [LICENSE](LICENSE) for details.
